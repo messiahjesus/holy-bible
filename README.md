@@ -1,4 +1,5 @@
 # 📖 Holy Bible
+![Four Gospels](https://hips.hearstapps.com/hmg-prod/images/cuneiform-on-clay-tablet-royalty-free-image-1761944184.pjpeg?crop=1xw:0.752xh;center,top&resize=1200:*)
 
 ## 🧾 About
 
